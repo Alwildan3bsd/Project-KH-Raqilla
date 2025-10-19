@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBottle Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoBottle Exchange</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#how">How It Works</a>
+            <a href="#drop">Drop Points</a>
+        </nav>
+    </header>
+    
+    <!--Hero-->
+
+    <section id="home" class="hero">
+        <h1>Turneth Bottles into Rupiah and Goods of Kindly Nature unto the Earth.</h1>
+    </section>
+
+    <div class="container">
+        <div class="calculator">
+            <h2>Kalkulator Botol</h2>
+            <p>Pray, Enter Thy Number of Bottles. = </p>
+            <p>Value, Thy Bottle = 500 rp</p>
+            <input type="number" id="bottleInput" placeholder="Jumlah Botol">
+            <button onclick="calculateValue()">Hitung</button>
+            <div class="result" id="resultText"></div>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h3>10,000 +</h3>
+            <p>The Tally of Bottles Assembled</p>
+        </div>
+        <div class="card">
+            <h3>500 KG</h3>
+            <p>The Measure of Plastic That Hath Been Recycled</p>
+        </div>
+        <div class="card">
+            <h3>1 Ton</h3>
+            <p>The Reckoning of Bottles Assembled</p>
+        </div>
+    </div>
+
+    <section id = "how" class="container">
+        <h2>How It Works</h2>
+        <p>Thrice Simple Steps to Convert a Plastic Bottle into Gold</p>
+        <p>And Transformeth into a Goodly Product Befitting a Gentle Earth</p>
+        <div class="steps">
+            <div class="step">
+                <h3>1. Gathering</h3>
+                <p>Gather ye used plastic bottles from about thy dwelling place</p>
+            </div>
+            <div class="step">
+                <h3>2. Exchange</h3>
+                <p>Bring thy bottles unto the nearest outlet to be exchanged for coin and points digital</p>
+            </div>
+            <div class="step">
+                <h3>3. Make New Again</h3>
+                <p>Anon, the bottles shall be wrought into other new and useful goods.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="drop" class="container">
+        <h2>Points of Deposit</h2>
+        <p>Seek ye the nearest place here to exchange thy bottles:</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d952.6793523735824!2d106.69422316955263!3d-6.312928399604778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e5773f02a2d9%3A0xd59dd914a36dcdde!2sAl-Wildan%20Islamic%20School%203%20BSD%20City!5e1!3m2!1sen!2sid!4v1759744508378!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <script src="script.js"></script>
+   
+</body>
+</html>
